@@ -5,3 +5,5 @@
 - dove-dao 基于mybatis封装
 - dove-spring-boot-starter 处理通过IP动态指定运行环境（dev，test，prod）
 
+
+用户名/密码  admin1/111111
