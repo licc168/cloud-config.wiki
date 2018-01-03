@@ -1,4 +1,5 @@
-用户名/密码  admin1/111111
+### 用户名/密码   
+admin1/111111
 
 ### SpringCloudConfig+jdbc 配置中心
 - dove-config-admin 配置中心管理后台
